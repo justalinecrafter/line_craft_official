@@ -1,5 +1,6 @@
-import { initializeApp } from
-    "https://www.gstatic.com/firebasejs/12.17.0/firebase-app.js";
+// 管理画面へのログイン
+
+import { app } from "../js/firebase.js";
 
 import {
     getAuth,
@@ -8,46 +9,27 @@ import {
     "https://www.gstatic.com/firebasejs/12.17.0/firebase-auth.js";
 
 
-const firebaseConfig = {
-  apiKey: "AIzaSyBBFGow2_dY1K_TzaJMlrMTtEpgzaDtqi0",
-  authDomain: "linecraftposts.firebaseapp.com",
-  projectId: "linecraftposts",
-  storageBucket: "linecraftposts.firebasestorage.app",
-  messagingSenderId: "976055610808",
-  appId: "1:976055610808:web:cd19e2b33b5e8d1b2eb34d",
-  measurementId: "G-L3MMMK5NB3"
-};
-
-
-const app = initializeApp(firebaseConfig);
-
 const auth = getAuth(app);
 
+const form = document.getElementById("loginForm");
+const loginButton = document.getElementById("loginButton");
+const message = document.getElementById("message");
 
-document.getElementById("loginButton").addEventListener("click", async () => {
 
-    const email =
-        document.getElementById("email").value;
+form.addEventListener("submit", async (event) => {
+    event.preventDefault();
 
-    const password =
-        document.getElementById("password").value;
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value;
+
+    loginButton.disabled = true;
 
     try {
-
-        await signInWithEmailAndPassword(
-            auth,
-            email,
-            password
-        );
-
+        await signInWithEmailAndPassword(auth, email, password);
         location.href = "admin.html";
-
     } catch (error) {
-
-        document.getElementById("message").textContent =
-            "ログインできませんでした";
-
         console.error(error);
+        message.textContent = "ログインできませんでした";
+        loginButton.disabled = false;
     }
-
 });

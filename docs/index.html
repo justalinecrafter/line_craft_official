@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -6,43 +5,44 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>LineCraft</title>
+    <meta name="description" content="マインクラフトのサバイバルで、ひたすら一直線に道を伸ばし、それに沿って世界を開発するシリーズ「LineCraft」の公式サイト。">
 
-    <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=LINE+Seed+JP&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap">
+    <link rel="preload" href="images/hero.webp" as="image" type="image/webp">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/common.js" defer></script>
 </head>
 
 <body>
 
     <!-- 固定ヘッダー -->
     <header class="header">
-
-        <a href="#" class="logo">
-            <img src="images/logo.png" alt="LineCraft">
+        <a href="#" class="logo" aria-current="page">
+            <img src="images/logo.webp" alt="LineCraft" width="480" height="270">
         </a>
 
-        <button class="menu-button" id="menuButton" aria-label="メニュー">
+        <a href="world.html" class="header-link">ワールドを見る</a>
+
+        <button type="button" class="menu-button" id="menuButton" aria-label="メニューを開く" aria-controls="sideMenu" aria-expanded="false">
             <span></span>
             <span></span>
             <span></span>
         </button>
     </header>
 
+    <!-- サイドメニュー -->
+    <nav class="side-menu" id="sideMenu" aria-label="サイトメニュー">
+        <button type="button" class="close-button" id="closeButton" aria-label="メニューを閉じる">×</button>
 
-    <!-- メニュー -->
-    <nav class="side-menu" id="sideMenu">
-
-        <button class="close-button" id="closeButton" aria-label="メニューを閉じる">
-            ×
-        </button>
-
-        <a href="#">ホーム</a>
+        <a href="#" aria-current="page">ホーム</a>
         <a href="news.html">最新情報</a>
+        <a href="world.html">ワールドMap</a>
+        <a href="download.html">ワールドダウンロード</a>
         <a href="contact.html">コンタクト</a>
-
     </nav>
-
 
     <!-- メインコンテンツ -->
     <main>
@@ -50,56 +50,51 @@
         <section class="hero" id="home">
             <div class="hero-content">
                 <h1>一直線に発展</h1>
-
             </div>
-
         </section>
 
-                <section id="news" class="section">
-            <h2>
-                最新情報
-            </h2>
-                <a id="news_link" href="news.html" class="section-link">最新情報を見る</a>
+        <section class="section" id="news">
+            <h2>最新情報</h2>
+            <a href="news.html" class="section-link">最新情報を見る</a>
         </section>
 
-        <section id="series" class="section">
-            <h2>
-                シリーズについて
-            </h2>
-                <h3>
-                    マインクラフトのサバイバルで、ひたすら一直線状に道を伸ばし、それに沿って世界を開発するシリーズ。
-                    <br>主にYT ShortsとTikTokで投稿。
-                    <br>投稿者はいつ失踪してもおかしくないので注意が必要。
-
-                </h3>
+        <section class="section" id="series">
+            <h2>シリーズについて</h2>
+            <p class="section-text">
+                マインクラフトのサバイバルで、ひたすら一直線状に道を伸ばし、それに沿って世界を開発するシリーズ。
+                <br>主にYT ShortsとTikTokで投稿。
+                <br>投稿者はいつ失踪してもおかしくないので注意が必要。
+            </p>
         </section>
 
-        <section id="links" class="section">
-            <h2>
-                リンク
-            </h2>
+        <section class="section" id="world">
+            <h2>ワールドMap</h2>
+            <div class="button-row">
+                <a href="world.html" class="section-link">ワールドMapを見る</a>
+                <a href="download.html" class="section-link">ワールドダウンロード</a>
+            </div>
+        </section>
+
+        <section class="section" id="links">
+            <h2>リンク</h2>
 
             <div class="social-links">
-            <a href="https://www.youtube.com/@jerashianMC" target="_blank" rel="noopener">
-                <img class="social-icon" src="images/social/yt.png" alt="YouTube">
-            </a>
+                <a href="https://www.youtube.com/@jerashianMC" target="_blank" rel="noopener">
+                    <img class="social-icon" src="images/social/yt.webp" alt="YouTube チャンネル" width="160" height="160" loading="lazy">
+                </a>
 
-            <a href="https://www.tiktok.com/@line_crafter" target="_blank" rel="noopener">
-                <img class="social-icon" src="images/social/tiktok.png" alt="TikTok">
-            </a>
+                <a href="https://www.tiktok.com/@line_crafter" target="_blank" rel="noopener">
+                    <img class="social-icon" src="images/social/tiktok.webp" alt="TikTok" width="160" height="160" loading="lazy">
+                </a>
 
-            <a href="https://www.youtube.com/playlist?list=PLGIOcVHztgmcfi1O3RwohAkkcUlfV1zFz" target="_blank" rel="noopener">
-                <img class="social-icon" src="images/social/playlist.png" alt="Playlist">
-            </a>
+                <a href="https://www.youtube.com/playlist?list=PLGIOcVHztgmcfi1O3RwohAkkcUlfV1zFz" target="_blank" rel="noopener">
+                    <img class="social-icon" src="images/social/playlist.webp" alt="YouTube 再生リスト" width="160" height="160" loading="lazy">
+                </a>
             </div>
-            
         </section>
 
-        <section id="line_craft_history" class="section">
-            <h2>
-                簡単な経緯
-            </h2>
-
+        <section class="section" id="line_craft_history">
+            <h2>簡単な経緯</h2>
 
             <div class="timeline">
                 <div class="timeline-item">
@@ -116,24 +111,21 @@
                     <h3>2025/12</h3>
                     <p>氷ボート新幹線開通</p>
                 </div>
-                    <div class="timeline-item">
+
+                <div class="timeline-item">
                     <h3>2026/1</h3>
                     <p>現在の中心地に拠点を移す</p>
                 </div>
-                    <div class="timeline-item">
+
+                <div class="timeline-item">
                     <h3>2026</h3>
-                    <p>少しづつ開発が進む</p>
+                    <p>少しずつ開発が進む</p>
                 </div>
             </div>
-
-
-            
         </section>
-                <section id="yt_history" class="section">
-            <h2>
-                チャンネルの歴史
-            </h2>
 
+        <section class="section" id="yt_history">
+            <h2>チャンネルの歴史</h2>
 
             <div class="timeline">
                 <div class="timeline-item">
@@ -186,32 +178,24 @@
                     <p>登録者40,000人</p>
                 </div>
 
+                <!-- 現在の登録者数用の枠（今は空欄。中身を入れる処理は未実装） -->
                 <div class="timeline-item">
                     <h3 id="current-date"></h3>
                     <p id="subscriber-count"></p>
                 </div>
             </div>
-
-            
         </section>
 
-        </section>
-
-                <section id="contact" class="section">
-            <h2>
-                お問い合わせや質問
-            </h2>
-                <a id="form_link" href="contact.html" class="section-link">フォームにアクセス</a>
+        <section class="section" id="contact">
+            <h2>お問い合わせや質問</h2>
+            <a href="contact.html" class="section-link">フォームにアクセス</a>
         </section>
 
     </main>
 
     <footer class="footer">
-    <a href="https://www.youtube.com/@jerashianMC" target="_blank" rel="noopener">SUBSCRIBE @JerashianMC</a>
+        <a href="https://www.youtube.com/@jerashianMC" target="_blank" rel="noopener">SUBSCRIBE @JerashianMC</a>
     </footer>
 
-
-    <script src="common.js"></script>
 </body>
 </html>
-

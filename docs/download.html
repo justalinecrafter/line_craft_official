@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ワールドダウンロード | LineCraft</title>
+    <meta name="description" content="一直線に発展させるマイクラシリーズ LineCraft の、2026/11/27 時点でのワールドを配布しています。Minecraft Java Edition 1.21.8 対応。">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap">
+    <link rel="preload" href="images/hero.webp" as="image" type="image/webp">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/common.js" defer></script>
+</head>
+
+<body>
+
+    <!-- 固定ヘッダー -->
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="images/logo.webp" alt="LineCraft" width="480" height="270">
+        </a>
+
+        <a href="world.html" class="header-link">ワールドを見る</a>
+
+        <button type="button" class="menu-button" id="menuButton" aria-label="メニューを開く" aria-controls="sideMenu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- サイドメニュー -->
+    <nav class="side-menu" id="sideMenu" aria-label="サイトメニュー">
+        <button type="button" class="close-button" id="closeButton" aria-label="メニューを閉じる">×</button>
+
+        <a href="index.html">ホーム</a>
+        <a href="news.html">最新情報</a>
+        <a href="world.html">ワールドMap</a>
+        <a href="#" aria-current="page">ワールドダウンロード</a>
+        <a href="contact.html">コンタクト</a>
+    </nav>
+
+    <!-- メインコンテンツ -->
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1>ワールド配布</h1>
+            </div>
+        </section>
+
+        <section class="section" id="download">
+            <h2>ダウンロード</h2>
+
+            <!--
+                ダウンロード先が決まったら、下の a タグを次のように書き換える：
+                  href="（ZIP の URL）"、class から is-pending を消す、aria-disabled を消す、
+                  文字を「ダウンロード（ZIP・275MB）」にする
+            -->
+            <a class="section-link is-pending" aria-disabled="true">準備中</a>
+        </section>
+
+        <section class="section" id="contents">
+            <h2>収録内容</h2>
+
+            <div class="section-body">
+                <p>一直線に発展させるマイクラシリーズの、2026/11/27時点でのワールドです</p>
+                <p>対応バージョン：Minecraft Java Edition 1.21.8</p>
+            </div>
+        </section>
+
+        <section class="section" id="how-to">
+            <h2>遊び方</h2>
+
+            <div class="section-body">
+                <ol>
+                    <li>ZIP をダウンロードして展開する</li>
+                    <li>中の「LineCraft_World」フォルダを <code>.minecraft\saves\</code> に入れる</li>
+                    <li>Minecraft を起動して、シングルプレイから選ぶ</li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section" id="credit">
+            <h2>クレジット</h2>
+
+            <div class="section-body">
+                <p>
+                    Tectonic　作者：Apollo（Apollounknowndev）／ MIT License<br>
+                    <a href="https://modrinth.com/datapack/tectonic" target="_blank" rel="noopener">https://modrinth.com/datapack/tectonic</a>
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="https://www.youtube.com/@jerashianMC" target="_blank" rel="noopener">SUBSCRIBE @JerashianMC</a>
+    </footer>
+
+</body>
+</html>

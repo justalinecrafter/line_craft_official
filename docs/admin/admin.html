@@ -1,41 +1,32 @@
 <!DOCTYPE html>
 <html lang="ja">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
 
     <title>LineCraft News 管理画面</title>
 
-    <link rel="stylesheet" href="style.css">
+    <script src="admin.js" type="module"></script>
 </head>
 
 <body>
 
-    <main>
+    <!-- ログイン確認が終わるまでは非表示 -->
+    <main id="adminMain" hidden>
 
         <h1>LineCraft News</h1>
         <p>管理画面</p>
 
-        <textarea
-            id="postText"
-            placeholder="ニュースを入力してください"
-        ></textarea>
+        <textarea id="postText" placeholder="ニュースを入力してください"></textarea>
 
-        <button id="postButton">
-            投稿する
-        </button>
+        <button type="button" id="postButton">投稿する</button>
 
-        <button id="logoutButton">
-            ログアウト
-        </button>
+        <button type="button" id="logoutButton">ログアウト</button>
 
-        <p id="message"></p>
+        <p id="message" role="status"></p>
 
     </main>
 
-    <script type="module" src="admin.js"></script>
-
 </body>
-
 </html>

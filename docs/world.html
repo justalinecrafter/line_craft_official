@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ワールドMap | LineCraft</title>
+    <meta name="description" content="LineCraft のワールドを 3D マップ（BlueMap）でブラウザから見て回れます。">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/common.js" defer></script>
+    <script src="js/world.js" defer></script>
+</head>
+
+<body class="page-world">
+
+    <!-- 固定ヘッダー -->
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="images/logo.webp" alt="LineCraft" width="480" height="270">
+        </a>
+
+        <button type="button" class="menu-button" id="menuButton" aria-label="メニューを開く" aria-controls="sideMenu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- サイドメニュー -->
+    <nav class="side-menu" id="sideMenu" aria-label="サイトメニュー">
+        <button type="button" class="close-button" id="closeButton" aria-label="メニューを閉じる">×</button>
+
+        <a href="index.html">ホーム</a>
+        <a href="news.html">最新情報</a>
+        <a href="#" aria-current="page">ワールドMap</a>
+        <a href="download.html">ワールドダウンロード</a>
+        <a href="contact.html">コンタクト</a>
+    </nav>
+
+    <!-- メインコンテンツ：BlueMap を画面いっぱいに表示（ヘッダーは半透明で上に重ねる） -->
+    <main>
+        <h1 class="visually-hidden">ワールドMap</h1>
+
+        <iframe class="world-frame" id="worldFrame" src="world/" title="LineCraft ワールドMap（BlueMap）" allow="fullscreen"></iframe>
+    </main>
+
+</body>
+</html>

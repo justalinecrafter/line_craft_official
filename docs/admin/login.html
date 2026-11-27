@@ -2,21 +2,27 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+
     <title>LineCraft Login</title>
+
+    <script src="login.js" type="module"></script>
 </head>
 
 <body>
 
     <h1>Login</h1>
 
-    <input id="email" type="email" placeholder="メールアドレス">
-    <input id="password" type="password" placeholder="パスワード">
+    <!-- form にすることで Enter キーでもログインできる -->
+    <form id="loginForm">
+        <input id="email" type="email" placeholder="メールアドレス" autocomplete="username" required>
+        <input id="password" type="password" placeholder="パスワード" autocomplete="current-password" required>
 
-    <button id="loginButton">ログイン</button>
+        <button type="submit" id="loginButton">ログイン</button>
+    </form>
 
-    <p id="message"></p>
-
-    <script type="module" src="login.js"></script>
+    <p id="message" role="status"></p>
 
 </body>
 </html>

@@ -1,75 +1,67 @@
-
 <!DOCTYPE html>
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>LineCraft</title>
+    <title>コンタクト | LineCraft</title>
+    <meta name="description" content="LineCraft へのお問い合わせや質問はこちらのフォームから。">
 
-    <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=LINE+Seed+JP&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap">
+    <link rel="preload" href="images/hero.webp" as="image" type="image/webp">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/common.js" defer></script>
 </head>
 
-<body id="contact-form">
+<body class="page-contact">
 
     <!-- 固定ヘッダー -->
     <header class="header">
         <a href="index.html" class="logo">
-            <img src="images/logo.png" alt="LineCraft">
+            <img src="images/logo.webp" alt="LineCraft" width="480" height="270">
         </a>
 
-        <button class="menu-button" id="menuButton" aria-label="メニュー">
+        <a href="world.html" class="header-link">ワールドを見る</a>
+
+        <button type="button" class="menu-button" id="menuButton" aria-label="メニューを開く" aria-controls="sideMenu" aria-expanded="false">
             <span></span>
             <span></span>
             <span></span>
         </button>
     </header>
 
-
-    <!-- メニュー -->
-    <nav class="side-menu" id="sideMenu">
-
-        <button class="close-button" id="closeButton" aria-label="メニューを閉じる">
-            ×
-        </button>
+    <!-- サイドメニュー -->
+    <nav class="side-menu" id="sideMenu" aria-label="サイトメニュー">
+        <button type="button" class="close-button" id="closeButton" aria-label="メニューを閉じる">×</button>
 
         <a href="index.html">ホーム</a>
         <a href="news.html">最新情報</a>
-        <a href="#">コンタクト</a>
-
+        <a href="world.html">ワールドMap</a>
+        <a href="download.html">ワールドダウンロード</a>
+        <a href="#" aria-current="page">コンタクト</a>
     </nav>
-
 
     <!-- メインコンテンツ -->
     <main>
 
-        <section class="hero" id="contact_hero">
+        <section class="hero">
             <div class="hero-content">
                 <h1>コンタクト</h1>
-
             </div>
         </section>
 
         <div class="contact-form">
-            <iframe
-                src="https://forms.gle/k1q1xhJJUpSPrkXc9"
-                frameborder="0">
-            </iframe>
+            <iframe src="https://forms.gle/k1q1xhJJUpSPrkXc9" title="お問い合わせフォーム"></iframe>
         </div>
 
     </main>
 
     <footer class="footer">
-    <a href="https://www.youtube.com/@jerashianMC" target="_blank" rel="noopener">SUBSCRIBE @JerashianMC</a>
+        <a href="https://www.youtube.com/@jerashianMC" target="_blank" rel="noopener">SUBSCRIBE @JerashianMC</a>
     </footer>
-
-
-
-<script type="module" src="common.js"></script>
 
 </body>
 </html>
-
